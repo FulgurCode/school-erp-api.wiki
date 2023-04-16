@@ -1,5 +1,3 @@
-# Installation & Setup
-
 ## Installation
 
 1. Install Go programming language from [here](https://go.dev/doc/install) 
