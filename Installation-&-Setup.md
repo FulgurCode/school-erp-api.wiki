@@ -1,7 +1,16 @@
-# Setup
-1. Install and setup [Go](https://go.dev/doc/install) and [Mongodb](https://www.mongodb.com/docs/manual/installation/)
+# Installation & Setup
 
-2. Clone this repository and change directory
+## Installation
+
+1. Install Go programming language from [here](https://go.dev/doc/install) 
+2. Install Mongo DB from [here](https://www.mongodb.com/docs/manual/installation/)
+
+## Database Setup
+
+
+## Server Setup
+
+1. Clone this repository and change directory
    
    ```shell
    git clone https://github.com/FulgurCode/school-erp-api
@@ -37,11 +46,3 @@
    ```shell
    go mod tidy
    ```
-
-6. Build and run executable file
-   
-   ```shell
-   go build .
-   ```
-   
-   Now run the executable for your OS
