@@ -5,4 +5,4 @@
 Admin routes for authentication
 
 * **[Login](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Login)** : `/api/admin/login`
-
+* **[Checklogin](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Checklogin)** : `/api/admin/checklogin`
