@@ -2,6 +2,14 @@
 
 ## Authentication 
 
+Default credentials of admin user
+
+```
+username = admin
+password = password
+```
+You can change the password later for better security.
+
 Admin routes for authentication
 
 * **[Login](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Login)** : `/api/admin/login`
