@@ -20,14 +20,6 @@
 mongoimport -d "school-erp" -c "admin" --type "json" --file "database.json"
 ```
 
-Default credentials of admin user
-
-```
-username = admin
-password = password
-```
-You can change the password later for better security.
-
 # Server Setup
 
 1. Clone this repository and change directory
