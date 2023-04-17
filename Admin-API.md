@@ -1,8 +1,8 @@
 # Routes in `/api/admin` 
 
-## Open API
+## Authentication 
 
-Open endpoints require no Authentication
+Admin routes for authentication
 
 * login : `/api/admin/login`
 
