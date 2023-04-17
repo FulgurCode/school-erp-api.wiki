@@ -1,5 +1,8 @@
 # Pages
 
-**1. [Installation & Setup](https://github.com/FulgurCode/school-erp-api/wiki/Installation-%26-Setup)**
+* **[Installation & Setup](https://github.com/FulgurCode/school-erp-api/wiki/Installation-%26-Setup)**
 
-**2. [API ](https://github.com/FulgurCode/school-erp-api/wiki/API)**
+## API Routes
+
+* **[Admin](https://github.com/FulgurCode/school-erp-api/wiki/Admin-API)** : Routes starts with `/api/admin`
+  
