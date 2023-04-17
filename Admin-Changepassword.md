@@ -4,7 +4,7 @@ Used to change as admin password.
 
 **URL** : `/api/admin/change-password`
 
-**Method** : `POST`
+**Method** : `PUT`
 
 **Auth Required** : Yes
 
