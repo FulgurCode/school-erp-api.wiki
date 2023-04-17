@@ -21,7 +21,7 @@ Used to login as admin.
 
 ```json
 {
-    "username": "admin,
+    "username": "admin",
     "password": "password"
 }
 ```
