@@ -26,7 +26,7 @@ Default credentials of admin user
 username = admin
 password = password
 ```
-You can change password later for better security.
+You can change the password later for better security.
 
 # Server Setup
 
