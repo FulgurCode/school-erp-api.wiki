@@ -10,7 +10,7 @@ Used to check if logged in as admin.
 
 ## Success Response
 
-### Condition : logged in.
+### Condition : Logged In.
 
 **Code** : `200 OK`
 
@@ -20,7 +20,7 @@ Used to check if logged in as admin.
 true
 ```
 
-### Condition :  not logged in.
+### Condition :  Not Logged In.
 
 **Code** : `200 OK`
 
