@@ -10,6 +10,8 @@ Used to check if logged in as admin.
 
 ## Success Response
 
+### Condition : logged in.
+
 **Code** : `200 OK`
 
 **Content example**
@@ -18,11 +20,9 @@ Used to check if logged in as admin.
 true
 ```
 
-## Error Response
+### Condition :  not logged in.
 
-### Condition : If not logged in.
-
-**Code** : `401 Unauthorized`
+**Code** : `200 OK`
 
 **Content** :
 
