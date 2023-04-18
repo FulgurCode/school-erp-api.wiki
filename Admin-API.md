@@ -17,7 +17,7 @@ Admin routes for authentication
 * **[Logout](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Logout)** : `/api/admin/logout`
 * **[Change-password](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Changepassword)** : `/api/admin/change-password`
 
-## Authentication 
+## Admission 
 
 Admin routes for admission
 
