@@ -8,6 +8,36 @@ Route used for entering new admission
 
 **Auth Required** : YES
 
+**Data constraints**
+
+```json
+{
+  "admissionDate": "[ date of admission ]",
+  "applicationNo": "[ application number in central admission registry ]",
+  "name": "[ name of student ]",
+  "aadhaarNo": "[ aadhaar number of student ]",
+  "gender": "[ gender of student ]",
+  "nameOfParent": "[ name of parent / guardian ]",
+  "occupationOfParent": "[ occupation of parent / guardian ]",
+  "relationshipWithGuardian": "[ Relationship of the student to the guardian ]",
+  "religion": "[ religion of student ]",
+  "caste": "[ caste of student ]",
+  "dob": "[ date of birth of student ]",
+  "class": "[ class of student ]",
+  "course": "[ student course ]",
+  "qualifyingExamDetails": {
+    "nameOfBoard": "[ board name of qualifying exam ]",
+    "registerNo": "[ register number of qualifying exam ]",
+    "passsingTime": "[ month and year of passing ]"
+  },
+  "tcDetailsOnAdmission": {
+    "number": "[ tc number ]",
+    "date": "[ tc issued date ]",
+    "school": "[ tc issued school ]"
+  }
+}
+```
+
 ## Success Response
 
 **Code** : `200 OK`
