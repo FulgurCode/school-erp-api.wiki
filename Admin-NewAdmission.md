@@ -25,6 +25,7 @@ Route used for entering new admission
   "dob": "[ date of birth of student ]",
   "class": "[ class of student ]",
   "course": "[ student course ]",
+  "secondLanguage": "[ second language of student ]",
   "qualifyingExamDetails": {
     "nameOfBoard": "[ board name of qualifying exam ]",
     "registerNo": "[ register number of qualifying exam ]",
@@ -36,6 +37,7 @@ Route used for entering new admission
     "school": "[ tc issued school ]"
   }
 }
+
 ```
 
 ## Success Response
