@@ -21,6 +21,6 @@ Admin routes for authentication
 
 Admin routes for admission
 
-* **[New-admission](https://github.com/FulgurCode/school-erp-api/wiki/Admin-NewAdmission)
+* **[New-admission](https://github.com/FulgurCode/school-erp-api/wiki/Admin-NewAdmission)** : `/api/admin/new-admission`
 
 
