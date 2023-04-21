@@ -22,6 +22,7 @@ Route used for entering new admission
   "relationshipWithGuardian": "[ Relationship of the student to the guardian ]",
   "religion": "[ religion of student ]",
   "caste": "[ caste of student ]",
+  "category": "[ category of student ]",
   "dob": "[ date of birth of student ]",
   "class": "[ class of student ]",
   "course": "[ student course ]",
