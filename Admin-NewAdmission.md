@@ -1,6 +1,6 @@
 # New Admission
 
-Route used for entering new admission
+Route for entering new admission
 
 **URL** : `/api/admin/new-admission`
 
