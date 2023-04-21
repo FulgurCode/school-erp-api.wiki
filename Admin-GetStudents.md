@@ -27,6 +27,7 @@ Route Used to get students details.
 
 ```json
 {
+  "_id": "64424a9966a320ce9b7c7f7a",
   "admissionNo": "1",
   "admissionDate": "21-04-2023",
   "applicationNo": "1",
