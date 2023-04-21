@@ -45,7 +45,6 @@ Route used for entering new admission
 
 ```json
 {
-  "admissionNo": 1,
   "admissionDate": "21-04-2023",
   "applicationNo": "AD2023XYZ",
   "name": "Amit Kumar",
