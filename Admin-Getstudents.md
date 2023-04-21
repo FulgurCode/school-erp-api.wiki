@@ -26,7 +26,7 @@ Route Used to get students details.
 
 ```json
 {
-  "admissionNo": 1,
+  "admissionNo": "1",
   "admissionDate": "21-04-2023",
   "applicationNo": "AD2023XYZ",
   "name": "Amit Kumar",
@@ -39,12 +39,12 @@ Route Used to get students details.
   "caste": "Nair",
   "category": "General",
   "dob": "15-05-2005",
-  "class": 11,
+  "class": "11",
   "course": "PCMB",
   "secondLanguage": "Hindi",
   "qualifyingExamDetails": {
     "nameOfBoard": "CBSE",
-    "registerNo": 3456,
+    "registerNo": "3456",
     "passsingTime": "March-2023"
   },
   "tcDetailsOnAdmission": {
