@@ -26,32 +26,32 @@ Route Used to get students details.
 
 ```json
 {
-    "admissionNo": "1",
-    "admissionDate": "21-04-2023",
-    "applicationNo": "1",
-    "name": "Amit Kumar",
-    "aadhaarNo": "1234 5678 9012",
-    "gender": "Male",
-    "nameOfParent": "Rajesh Kumar",
-    "occupationOfParent": "Businessman",
-    "relationshipWithGuardian": "Father",
-    "religion": "Hindu",
-    "caste": "Nair",
-    "category": "General",
-    "dob": "15-05-2005",
-    "class": "11",
-    "course": "PCMB",
-    "secondLanguage": "Hindi",
-    "qualifyingExamDetails": {
-        "nameOfBoard": "CBSE",
-        "registerNo": "3456",
-        "passsingTime": "March-2023"
-    },
-    "tcDetailsOnAdmission": {
-        "number": "TC-2023-XYZ",
-        "date": "20-04-2023",
-        "school": "ABC High School"
-    }
+  "admissionNo": "1",
+  "admissionDate": "21-04-2023",
+  "applicationNo": "1",
+  "name": "Amit Kumar",
+  "aadhaarNo": "1234 5678 9012",
+  "gender": "Male",
+  "nameOfParent": "Rajesh Kumar",
+  "occupationOfParent": "Businessman",
+  "relationshipWithGuardian": "Father",
+  "religion": "Hindu",
+  "caste": "Nair",
+  "category": "General",
+  "dob": "15-05-2005",
+  "class": "11",
+  "course": "PCMB",
+  "secondLanguage": "Hindi",
+  "qualifyingExamDetails": {
+    "nameOfBoard": "CBSE",
+    "registerNo": "3456",
+    "passsingTime": "March-2023"
+  },
+  "tcDetailsOnAdmission": {
+    "number": "TC-2023-XYZ",
+    "date": "20-04-2023",
+    "school": "ABC High School"
+  }
 }
 ```
 ## Error Response 
