@@ -16,6 +16,7 @@ Route used for entering new admission
   "applicationNo": "[ application number in central admission registry ]",
   "name": "[ name of student ]",
   "aadhaarNo": "[ aadhaar number of student ]",
+  "phone": "[ phone number of student/parent ]",
   "gender": "[ gender of student ]",
   "nameOfParent": "[ name of parent / guardian ]",
   "occupationOfParent": "[ occupation of parent / guardian ]",
