@@ -1,6 +1,6 @@
 # Get Students 
 
-Used to get students details.
+Route Used to get students details.
 
 **URL** : `/api/admin/get-students`
 
