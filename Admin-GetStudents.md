@@ -11,6 +11,7 @@ Route Used to get students details.
 **Query**
 
 `search` : To specify find student based on what 
+
 `value` : Value that can be used to identify the student
 
 **Example query** 
