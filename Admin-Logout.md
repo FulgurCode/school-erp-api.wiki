@@ -4,7 +4,7 @@ Used to logout as admin.
 
 **URL** : `/api/admin/logout`
 
-**Method** : `GET`
+**Method** : `DELETE`
 
 **Auth Required** : Yes
 
