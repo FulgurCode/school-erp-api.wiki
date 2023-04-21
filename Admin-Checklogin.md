@@ -1,6 +1,6 @@
 # Check Login
 
-Used to check if logged in as admin.
+Route to check if logged in as admin.
 
 **URL** : `/api/admin/checklogin`
 
