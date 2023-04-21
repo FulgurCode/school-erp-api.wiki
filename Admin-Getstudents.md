@@ -31,6 +31,7 @@ Route Used to get students details.
   "applicationNo": "1",
   "name": "Amit Kumar",
   "aadhaarNo": "1234 5678 9012",
+  "phone": "9876543210",
   "gender": "Male",
   "nameOfParent": "Rajesh Kumar",
   "occupationOfParent": "Businessman",
@@ -45,7 +46,7 @@ Route Used to get students details.
   "qualifyingExamDetails": {
     "nameOfBoard": "CBSE",
     "registerNo": "3456",
-    "passsingTime": "March-2023"
+    "passingTime": "March-2023"
   },
   "tcDetailsOnAdmission": {
     "number": "TC-2023-XYZ",
