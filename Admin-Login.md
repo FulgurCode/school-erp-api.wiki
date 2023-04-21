@@ -1,6 +1,6 @@
 # Login
 
-Used to login as admin.
+Route to login as admin.
 
 **URL** : `/api/admin/login`
 
