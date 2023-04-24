@@ -34,6 +34,7 @@ Route to login as admin.
 ```json
 "Login Successful"
 ```
+Note: A session will be created for the user upon successful login.
 
 ## Error Response
 
