@@ -37,6 +37,8 @@ applicationNo,name,phone,gender,dob,category
 "Successfully added"
 ```
 
+Note: The status of the student will be set to 'pending' on the server.
+
 ## Error Response
 
 ### Condition : Not Logged In as admin.
