@@ -87,6 +87,8 @@ Route for editing an existing student.
 "Updated Successfully"
 ```
 
+Note : If the student being updated does not have an admission number yet and the status is set to 'permanent', a new admission number will be generated and assigned to the student on the server.
+
 ## Error Response
 
 ### Condition : Not Logged In as admin
