@@ -22,9 +22,7 @@ The `studentId` should be a string and represents the unique identifier of the s
 
 **Query example**
 
-```http
-/api/admin/upload-student-photo?studentId=1234
-```
+`http://localhost:9000/api/admin/upload-student-photo?studentId=1234`
 
 ## Success Response
 
