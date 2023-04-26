@@ -12,31 +12,31 @@ Route for entering new admission
 
 ```json
 {
-  "admissionDate": "[ date of admission ]",
-  "applicationNo": [ application number in central admission registry ],
-  "name": "[ name of student ]",
-  "aadhaarNo": "[ aadhaar number of student ]",
-  "phone": [ phone number of student/parent ],
-  "gender": "[ gender of student ]",
-  "nameOfParent": "[ name of parent / guardian ]",
-  "occupationOfParent": "[ occupation of parent / guardian ]",
-  "relationshipWithGuardian": "[ Relationship of the student to the guardian ]",
-  "religion": "[ religion of student ]",
-  "caste": "[ caste of student ]",
-  "category": "[ category of student ]",
-  "dob": "[ date of birth of student ]",
-  "class": [ class of student ],
-  "course": "[ student course ]",
-  "secondLanguage": "[ second language of student ]",
+  "admissionDate": "date of admission",
+  "applicationNo": "application number in central admission registry", // This should be an integer
+  "name": "name of student",
+  "aadhaarNo": "aadhaar number of student",
+  "phone": "phone number of student/parent", // This should be an integer
+  "gender": "gender of student",
+  "nameOfParent": "name of parent / guardian",
+  "occupationOfParent": "occupation of parent / guardian",
+  "relationshipWithGuardian": "Relationship of the student to the guardian",
+  "religion": "religion of student",
+  "caste": "caste of student",
+  "category": "category of student",
+  "dob": "date of birth of student",
+  "class": "class of student", // This should be an integer
+  "course": "student course",
+  "secondLanguage": "second language of student",
   "qualifyingExamDetails": {
-    "nameOfBoard": "[ board name of qualifying exam ]",
-    "registerNo": [ register number of qualifying exam ],
-    "passsingTime": "[ month and year of passing ]"
+    "nameOfBoard": "board name of qualifying exam",
+    "registerNo": "register number of qualifying exam", // This should be an integer
+    "passsingTime": "month and year of passing"
   },
   "tcDetailsOnAdmission": {
-    "number": "[ tc number ]",
-    "date": "[ tc issued date ]",
-    "school": "[ tc issued school ]"
+    "number": "tc number",
+    "date": "tc issued date",
+    "school": "tc issued school"
   }
 }
 
