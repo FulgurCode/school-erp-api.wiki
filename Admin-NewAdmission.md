@@ -13,10 +13,10 @@ Route for entering new admission
 ```json
 {
   "admissionDate": "[ date of admission ]",
-  "applicationNo": "[ application number in central admission registry ]",
+  "applicationNo": [ application number in central admission registry ],
   "name": "[ name of student ]",
   "aadhaarNo": "[ aadhaar number of student ]",
-  "phone": "[ phone number of student/parent ]",
+  "phone": [ phone number of student/parent ],
   "gender": "[ gender of student ]",
   "nameOfParent": "[ name of parent / guardian ]",
   "occupationOfParent": "[ occupation of parent / guardian ]",
@@ -25,12 +25,12 @@ Route for entering new admission
   "caste": "[ caste of student ]",
   "category": "[ category of student ]",
   "dob": "[ date of birth of student ]",
-  "class": "[ class of student ]",
+  "class": [ class of student ],
   "course": "[ student course ]",
   "secondLanguage": "[ second language of student ]",
   "qualifyingExamDetails": {
     "nameOfBoard": "[ board name of qualifying exam ]",
-    "registerNo": "[ register number of qualifying exam ]",
+    "registerNo": [ register number of qualifying exam ],
     "passsingTime": "[ month and year of passing ]"
   },
   "tcDetailsOnAdmission": {
@@ -47,10 +47,10 @@ Route for entering new admission
 ```json
 {
   "admissionDate": "21-04-2023",
-  "applicationNo": "1",
+  "applicationNo": 1,
   "name": "Amit Kumar",
   "aadhaarNo": "1234 5678 9012",
-  "phone": "9876543210",
+  "phone": 9876543210,
   "gender": "Male",
   "nameOfParent": "Rajesh Kumar",
   "occupationOfParent": "Businessman",
@@ -59,12 +59,12 @@ Route for entering new admission
   "caste": "Nair",
   "category": "General",
   "dob": "15-05-2005",
-  "class": "11",
+  "class": 11,
   "course": "PCMB",
   "secondLanguage": "Hindi",
   "qualifyingExamDetails": {
     "nameOfBoard": "CBSE",
-    "registerNo": "3456",
+    "registerNo": 3456,
     "passingTime": "March-2023"
   },
   "tcDetailsOnAdmission": {
