@@ -25,3 +25,9 @@ Admin routes for admission
 * **[Get-students](https://github.com/FulgurCode/school-erp-api/wiki/Admin-Getstudents)** : `/api/admin/get-students`
 * **[Import-students](https://github.com/FulgurCode/school-erp-api/wiki/Admin-ImportStudents)** : `/api/admin/import-students`
 
+## Student
+
+Admin routes for students
+
+* **[Edit-Student](https://github.com/FulgurCode/school-erp-api/wiki/Admin-EditStudent)** : `/api/admin/edit-student`
+
