@@ -31,7 +31,7 @@ The `studentId` should be a string and represents the unique identifier of the s
 **Content example**
 
 ```json
-"Photo uploaded successfully"
+"Successfully added"
 ```
 
 ## Error Response
