@@ -31,7 +31,7 @@ Route Used to get students details.
 		"_id": "6448bebb5161a7d2c2d8b79e",
 		"aadhaarNo": "1234 5678 9012",
 		"admissionDate": "21-04-2023",
-		"admissionNo": 3,
+		"admissionNo": 1,
 		"applicationNo": 1,
 		"caste": "Nair",
 		"category": "General",
