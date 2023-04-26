@@ -82,7 +82,7 @@ Route for entering new admission
 **Content example**
 
 ```json
-"Successfully added"
+"644953a14a6a764b8d7f0a98"
 ```
 
 ## Error Response
