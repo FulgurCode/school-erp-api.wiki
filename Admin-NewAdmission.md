@@ -21,13 +21,17 @@ Route for entering new admission
   "nameOfParent": "name of parent / guardian",
   "occupationOfParent": "occupation of parent / guardian",
   "relationshipWithGuardian": "Relationship of the student to the guardian",
+  "addressOfGuardian": "Address of Guardian",
   "religion": "religion of student",
   "caste": "caste of student",
   "category": "category of student",
+  "linguisticMinority": "minority language",
+  "obc": "if student comes in any obc category", // this should be boolean value
   "dob": "date of birth of student",
   "class": "class of student", // This should be an integer
   "course": "student course",
   "secondLanguage": "second language of student",
+  "status": "status of admission",
   "qualifyingExamDetails": {
     "nameOfBoard": "board name of qualifying exam",
     "registerNo": "register number of qualifying exam", // This should be an integer
@@ -39,7 +43,6 @@ Route for entering new admission
     "school": "tc issued school"
   }
 }
-
 ```
 
 **Data Example** 
