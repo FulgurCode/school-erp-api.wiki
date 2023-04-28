@@ -58,13 +58,17 @@ Route for entering new admission
   "nameOfParent": "Rajesh Kumar",
   "occupationOfParent": "Businessman",
   "relationshipWithGuardian": "Father",
+  "addressOfGuardian": "chattanchal,kasargod",
   "religion": "Hindu",
   "caste": "Nair",
   "category": "General",
+  "linguisticMinority": "kannada",
+  "obc": false, // this should be boolean value
   "dob": "15-05-2005",
   "class": 11,
   "course": "PCMB",
   "secondLanguage": "Hindi",
+  "status": "permanent",
   "qualifyingExamDetails": {
     "nameOfBoard": "CBSE",
     "registerNo": 3456,
