@@ -63,7 +63,7 @@ Route for entering new admission
   "caste": "Nair",
   "category": "General",
   "linguisticMinority": "kannada",
-  "obc": false, // this should be boolean value
+  "obc": false,
   "dob": "15-05-2005",
   "class": 11,
   "course": "PCMB",
