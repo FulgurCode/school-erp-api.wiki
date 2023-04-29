@@ -10,11 +10,20 @@ Route Used to get students details.
 
 **Query**
 
-`search` : To specify find student based on what 
+`search` : To specify find student based on what
+
+ **_mandatory_**
 
 `value` : Value that can be used to identify the student
 
-`status` : To specify the status of student ( if status is not passed it will search students with all status )
+ **_mandatory_**
+
+`status` : To specify the status of student  
+
+_if status is not passed it will search students with all status_
+
+***
+
 
 **Example query** 
 
@@ -82,3 +91,4 @@ Route Used to get students details.
 ```json
 "Request failed"
 ```
+***
