@@ -14,6 +14,8 @@ Route Used to get students details.
 
 `value` : Value that can be used to identify the student
 
+`status` : To specify the status of student ( if status is not passed it will search students with all status )
+
 **Example query** 
 
 `http://localhost:9000/api/admin/get-students?search=admissionNo&&value=1`
