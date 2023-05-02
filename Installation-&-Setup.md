@@ -20,6 +20,15 @@
 mongoimport -d "school-erp" -c "admin" --type "json" --file "database.json"
 ```
 
+### Create index for students
+
+1. Open mongosh to execute commands.
+2. Run these commands in mongosh one by one.
+```shell
+use school-erp
+db.students.createIndex({"name":"text","admissionNo":1,"applicationNo":1})
+```
+
 # Server Setup
 
 1. Clone this repository and change directory
